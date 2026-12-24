@@ -1,0 +1,6 @@
+{
+  "name": "NOVA AI",
+  "description": "Offline-first personal Android AI assistant with voice control, local memory, phone utilities, media studios, translator, travel planner, and privacy vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
